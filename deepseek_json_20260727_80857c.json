@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "🐍 Snake",
+    "url": "https://raw.githack.com/arcade/snake/main/index.html"
+  },
+  {
+    "id": 2,
+    "name": "🧩 Tetris",
+    "url": "https://raw.githack.com/arcade/tetris/main/index.html"
+  },
+  {
+    "id": 3,
+    "name": "🏓 Pong",
+    "url": "https://raw.githack.com/arcade/pong/main/index.html"
+  },
+  {
+    "id": 4,
+    "name": "🚗 Drift Hunters",
+    "url": "https://drift-hunters.vercel.app/"
+  },
+  {
+    "id": 5,
+    "name": "👾 Pac-Man",
+    "url": "https://pacman.vercel.app/"
+  },
+  {
+    "id": 6,
+    "name": "🦸 Super Mario 64",
+    "url": "https://sm64.vercel.app/"
+  },
+  {
+    "id": 7,
+    "name": "🎵 FNF (Hank)",
+    "url": "https://fnf-hank.vercel.app/"
+  },
+  {
+    "id": 8,
+    "name": "⛏️ Eaglercraft (MC)",
+    "url": "https://eaglercraft.com/"
+  },
+  {
+    "id": 9,
+    "name": "🎯 1v1.LOL",
+    "url": "https://1v1.lol/"
+  }
+]

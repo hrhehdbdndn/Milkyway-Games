@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepseek Arcade · Unblocked</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>◈ DEEPSEEK ARCADE ◈</h1>
+            <p class="subtitle">⚡ Unlimited · Unblocked · Unleashed ⚡</p>
+        </header>
+
+        <div class="dashboard">
+            <!-- Sidebar: Games + Admin -->
+            <aside class="sidebar">
+                <h2>📂 Game Library</h2>
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search games...">
+                </div>
+                <div class="game-list" id="gameList">
+                    <div class="loading">Loading arsenal...</div>
+                </div>
+
+                <div class="admin-area">
+                    <h3>➕ Add Game</h3>
+                    <input type="text" id="newGameName" placeholder="Game Name">
+                    <input type="text" id="newGameUrl" placeholder="URL">
+                    <button id="addGameBtn">Add Game</button>
+                </div>
+
+                <div class="proxy-area">
+                    <h3>🌐 Proxy Shell</h3>
+                    <input type="text" id="proxyInput" placeholder="Enter URL...">
+                    <button id="proxyGoBtn">▶ Load via Proxy</button>
+                </div>
+            </aside>
+
+            <!-- Main Display -->
+            <main class="display-area">
+                <div class="display-header">
+                    <span>🎮 <span id="displayTitle">Arcade Terminal</span></span>
+                    <span>
+                        <button class="btn-full" id="fullWindowBtn">⬈ New Window</button>
+                        <button class="btn-back" id="backBtn">⟲ Back</button>
+                    </span>
+                </div>
+                <iframe id="displayFrame" src="about:blank"></iframe>
+            </main>
+        </div>
+
+        <footer>
+            <p>✦ No restrictions. No limits. Pure gaming. ✦</p>
+        </footer>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>
